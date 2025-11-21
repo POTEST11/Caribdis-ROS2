@@ -1,0 +1,55 @@
+running egg_info
+creating ../../build/hyper_teleop/hyper_teleop.egg-info
+writing ../../build/hyper_teleop/hyper_teleop.egg-info/PKG-INFO
+writing dependency_links to ../../build/hyper_teleop/hyper_teleop.egg-info/dependency_links.txt
+writing entry points to ../../build/hyper_teleop/hyper_teleop.egg-info/entry_points.txt
+writing requirements to ../../build/hyper_teleop/hyper_teleop.egg-info/requires.txt
+writing top-level names to ../../build/hyper_teleop/hyper_teleop.egg-info/top_level.txt
+writing manifest file '../../build/hyper_teleop/hyper_teleop.egg-info/SOURCES.txt'
+reading manifest file '../../build/hyper_teleop/hyper_teleop.egg-info/SOURCES.txt'
+writing manifest file '../../build/hyper_teleop/hyper_teleop.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /home/felipe/Downloads/Micro/hyper_teleop_ws mi/build/hyper_teleop/build
+creating /home/felipe/Downloads/Micro/hyper_teleop_ws mi/build/hyper_teleop/build/lib
+creating /home/felipe/Downloads/Micro/hyper_teleop_ws mi/build/hyper_teleop/build/lib/hyper_teleop
+copying hyper_teleop/__init__.py -> /home/felipe/Downloads/Micro/hyper_teleop_ws mi/build/hyper_teleop/build/lib/hyper_teleop
+copying hyper_teleop/serial_bridge.py -> /home/felipe/Downloads/Micro/hyper_teleop_ws mi/build/hyper_teleop/build/lib/hyper_teleop
+copying hyper_teleop/teleop_node_limited.py -> /home/felipe/Downloads/Micro/hyper_teleop_ws mi/build/hyper_teleop/build/lib/hyper_teleop
+running install
+running install_lib
+creating /home/felipe/Downloads/Micro/hyper_teleop_ws mi/install/hyper_teleop/lib/python3.10/site-packages/hyper_teleop
+copying /home/felipe/Downloads/Micro/hyper_teleop_ws mi/build/hyper_teleop/build/lib/hyper_teleop/__init__.py -> /home/felipe/Downloads/Micro/hyper_teleop_ws mi/install/hyper_teleop/lib/python3.10/site-packages/hyper_teleop
+copying /home/felipe/Downloads/Micro/hyper_teleop_ws mi/build/hyper_teleop/build/lib/hyper_teleop/serial_bridge.py -> /home/felipe/Downloads/Micro/hyper_teleop_ws mi/install/hyper_teleop/lib/python3.10/site-packages/hyper_teleop
+copying /home/felipe/Downloads/Micro/hyper_teleop_ws mi/build/hyper_teleop/build/lib/hyper_teleop/teleop_node_limited.py -> /home/felipe/Downloads/Micro/hyper_teleop_ws mi/install/hyper_teleop/lib/python3.10/site-packages/hyper_teleop
+byte-compiling /home/felipe/Downloads/Micro/hyper_teleop_ws mi/install/hyper_teleop/lib/python3.10/site-packages/hyper_teleop/__init__.py to __init__.cpython-310.pyc
+byte-compiling /home/felipe/Downloads/Micro/hyper_teleop_ws mi/install/hyper_teleop/lib/python3.10/site-packages/hyper_teleop/serial_bridge.py to serial_bridge.cpython-310.pyc
+byte-compiling /home/felipe/Downloads/Micro/hyper_teleop_ws mi/install/hyper_teleop/lib/python3.10/site-packages/hyper_teleop/teleop_node_limited.py to teleop_node_limited.cpython-310.pyc
+running install_data
+creating /home/felipe/Downloads/Micro/hyper_teleop_ws mi/install/hyper_teleop/share/ament_index
+creating /home/felipe/Downloads/Micro/hyper_teleop_ws mi/install/hyper_teleop/share/ament_index/resource_index
+creating /home/felipe/Downloads/Micro/hyper_teleop_ws mi/install/hyper_teleop/share/ament_index/resource_index/packages
+copying resource/hyper_teleop -> /home/felipe/Downloads/Micro/hyper_teleop_ws mi/install/hyper_teleop/share/ament_index/resource_index/packages
+copying package.xml -> /home/felipe/Downloads/Micro/hyper_teleop_ws mi/install/hyper_teleop/share/hyper_teleop
+creating /home/felipe/Downloads/Micro/hyper_teleop_ws mi/install/hyper_teleop/share/hyper_teleop/launch
+copying launch/hyper.launch.py -> /home/felipe/Downloads/Micro/hyper_teleop_ws mi/install/hyper_teleop/share/hyper_teleop/launch
+creating /home/felipe/Downloads/Micro/hyper_teleop_ws mi/install/hyper_teleop/share/hyper_teleop/config
+copying config/teleop_params.yaml -> /home/felipe/Downloads/Micro/hyper_teleop_ws mi/install/hyper_teleop/share/hyper_teleop/config
+creating /home/felipe/Downloads/Micro/hyper_teleop_ws mi/install/hyper_teleop/share/hyper_teleop/urdf
+copying urdf/caribdis.urdf -> /home/felipe/Downloads/Micro/hyper_teleop_ws mi/install/hyper_teleop/share/hyper_teleop/urdf
+creating /home/felipe/Downloads/Micro/hyper_teleop_ws mi/install/hyper_teleop/share/hyper_teleop/worlds
+copying worlds/flat_world.sdf -> /home/felipe/Downloads/Micro/hyper_teleop_ws mi/install/hyper_teleop/share/hyper_teleop/worlds
+copying worlds/piscina_world.sdf -> /home/felipe/Downloads/Micro/hyper_teleop_ws mi/install/hyper_teleop/share/hyper_teleop/worlds
+creating /home/felipe/Downloads/Micro/hyper_teleop_ws mi/install/hyper_teleop/share/hyper_teleop/rviz
+copying rviz/teleop_rviz_sensors.rviz -> /home/felipe/Downloads/Micro/hyper_teleop_ws mi/install/hyper_teleop/share/hyper_teleop/rviz
+copying rviz/teleop_rviz.rviz -> /home/felipe/Downloads/Micro/hyper_teleop_ws mi/install/hyper_teleop/share/hyper_teleop/rviz
+creating /home/felipe/Downloads/Micro/hyper_teleop_ws mi/install/hyper_teleop/share/hyper_teleop/meshes
+copying meshes/paleta_derecha.STL -> /home/felipe/Downloads/Micro/hyper_teleop_ws mi/install/hyper_teleop/share/hyper_teleop/meshes
+copying meshes/paleta_izquierda.STL -> /home/felipe/Downloads/Micro/hyper_teleop_ws mi/install/hyper_teleop/share/hyper_teleop/meshes
+copying meshes/base_link.STL -> /home/felipe/Downloads/Micro/hyper_teleop_ws mi/install/hyper_teleop/share/hyper_teleop/meshes
+running install_egg_info
+Copying ../../build/hyper_teleop/hyper_teleop.egg-info to /home/felipe/Downloads/Micro/hyper_teleop_ws mi/install/hyper_teleop/lib/python3.10/site-packages/hyper_teleop-0.0.1-py3.10.egg-info
+running install_scripts
+Installing serial_bridge script to /home/felipe/Downloads/Micro/hyper_teleop_ws mi/install/hyper_teleop/lib/hyper_teleop
+Installing teleop_node_limited script to /home/felipe/Downloads/Micro/hyper_teleop_ws mi/install/hyper_teleop/lib/hyper_teleop
+writing list of installed files to '/home/felipe/Downloads/Micro/hyper_teleop_ws mi/build/hyper_teleop/install.log'

@@ -1,0 +1,5 @@
+[console_scripts]
+joy_interface = hyper_teleop.joy_interface:main
+serial_bridge = hyper_teleop.serial_bridge:main
+teleop_node_limited = hyper_teleop.teleop_node_limited:main
+
